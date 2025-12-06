@@ -49,7 +49,7 @@ function App() {
         {/* Social Links */}
         <div className="flex gap-3">
           <a
-            href="https://github.com/yourusername/credit-card-assistant"
+            href="https://github.com/VishavjeetSingh12"
             target="_blank"
             rel="noopener noreferrer"
             className="p-2 hover:bg-gray-100 rounded-lg transition-colors"
@@ -58,7 +58,7 @@ function App() {
             <Github className="w-5 h-5 text-gray-600" />
           </a>
           <a
-            href="https://linkedin.com/in/yourprofile"
+            href="https://www.linkedin.com/in/vishavjeet-"
             target="_blank"
             rel="noopener noreferrer"
             className="p-2 hover:bg-gray-100 rounded-lg transition-colors"
