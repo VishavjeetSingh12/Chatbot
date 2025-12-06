@@ -75,11 +75,6 @@ credit-card-assistant/
 │   ├── utils/
 │   │   └── responseGenerator.js  # AI response logic
 │   └── App.jsx              # Main application component
-├── docs/
-│   ├── architecture.md      # System architecture documentation
-│   └── api-documentation.md # API documentation
-└── demo/
-    └── walkthrough-video.md # Demo video links and script
 ```
 
 ## 🎯 Usage Examples
