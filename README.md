@@ -7,8 +7,7 @@ Follow the steps below to set up and run the project locally.
 1. Clone the repository
 
 ```bash
-git clone <your-repository-link>
-cd my-react-app
+git clone https://github.com/VishavjeetSingh12/Chatbot.git
 ```
 
 2. Install dependencies
