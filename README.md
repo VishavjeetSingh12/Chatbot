@@ -6,11 +6,25 @@ Follow the steps below to set up and run the project locally.
 
 📦 Installation
 1. Clone the repository
-git clone <your-repo-url>
-cd my-react-app
+git clone <copy the link of repository>
 
-2. Install dependencies
+2. Install dependencies (important)
+
 npm install
+
+# Vite + React plugin (dev)
+npm install --save-dev vite @vitejs/plugin-react
+
+# runtime dependency used in components
+npm install lucide-react
+
+# Tailwind + PostCSS (dev)
+npm install -D tailwindcss postcss autoprefixer
+
+# For Tailwind v4+ PostCSS plugin (if required)
+npm install -D @tailwindcss/postcss
+
+
 
 ▶️ Running the Project
 
@@ -23,15 +37,8 @@ The app will be available at:
 
 http://localhost:5173/
 
-🔧 Build for Production
-npm run build
 
-
-Preview the production build:
-
-npm run preview
-
-🛠 Requirements
+🛠 Requirements : - 
 
 These tools/libraries are required to run the project:
 
@@ -47,21 +54,6 @@ Check version:
 
 npm -v
 
-Vite
-
-Installed automatically through project dependencies.
-Official docs:
-https://vitejs.dev/
-
-lucide-react (icon library)
-
-Installed through:
-
-npm install lucide-react
-
-
-Library docs:
-https://lucide.dev/docs/lucide-react/
 
 📁 Environment
 
